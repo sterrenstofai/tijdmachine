@@ -1,0 +1,4 @@
+# De site is statische HTML: er is geen build-stap. Netlify publiceert de map public/.
+[build]
+  publish = "public"
+  command = ""
